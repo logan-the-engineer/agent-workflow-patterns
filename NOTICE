@@ -1,0 +1,12 @@
+Authorship and AI-assistance statement
+
+Designed and operated by Logan Lara. Implementation was drafted with AI coding assistants under my direction and review. All design decisions, approvals, and incident responses were mine.
+
+Limitations
+
+This is a personal automation and workflow system, not a production service with external users or
+service-level objectives. The sample tools are genericized, simplified implementations written for
+this study, not the private originals. No private data, repository history, logs, transcripts,
+prompts, or credentials are included. Every measured or quoted figure is either dated and
+reproducible by a command in this repository, or omitted. The implementation was drafted with AI
+coding assistants under my direction and review.
